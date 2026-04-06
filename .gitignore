@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.claude/
+loan_trace_output.txt
+temp_copy.xlsx
+Basel 3.1 Interpretation Results (ALCO).docx
